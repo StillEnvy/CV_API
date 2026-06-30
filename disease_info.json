@@ -1,0 +1,37 @@
+{
+  "Apple_Scab_Leaf": {
+    "name": "Apple Scab",
+    "description": "Apple scab is a fungal disease that causes dark lesions on leaves and fruit.",
+    "solution": "Remove infected leaves, improve air circulation, and apply fungicide when necessary."
+  },
+
+  "Apple_leaf": {
+    "name": "Healthy Apple Leaf",
+    "description": "The apple leaf is healthy and shows no visible symptoms of disease.",
+    "solution": "Maintain regular watering and fertilization."
+  },
+
+  "Bell_pepper_leaf": {
+    "name": "Healthy Bell Pepper Leaf",
+    "description": "The leaf is healthy without disease symptoms.",
+    "solution": "Continue routine plant care."
+  },
+
+  "Bell_pepper_leaf_spot": {
+    "name": "Bell Pepper Leaf Spot",
+    "description": "Leaf spot causes dark circular lesions that may reduce plant growth.",
+    "solution": "Remove infected leaves and avoid overhead watering."
+  },
+
+  "Tomato_Early_blight_leaf": {
+    "name": "Tomato Early Blight",
+    "description": "Early blight is caused by Alternaria solani and usually appears as brown concentric spots.",
+    "solution": "Remove infected leaves and apply fungicide if necessary."
+  },
+
+  "Tomato_leaf": {
+    "name": "Healthy Tomato Leaf",
+    "description": "Tomato leaf is healthy.",
+    "solution": "Continue routine maintenance."
+  }
+}
